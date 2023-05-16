@@ -1,1 +1,0 @@
-Ez a wiki oldal tartalmazza az SKM munkája során használt anyagokat, dokumentumokat.
